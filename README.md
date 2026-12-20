@@ -25,19 +25,19 @@ Aplikasi NabungKu dikembangkan sebagai aplikasi pencatatan tabungan. Fitur yang 
 ## 📸 Screenshot Aplikasi
 
 ### 1. Halaman Utama
-![Halaman Utama](screenshot/halaman-utama.jpeg)
+![Halaman Utama](screenshoot/halaman-utama.jpeg)
 
 ### 2. Edit Tabungan
-![Edit Tabungan](screenshot/edit-tabungan.jpeg)
+![Edit Tabungan](screenshoot/edit-tabungan.jpeg)
 
 ### 3. Ringkasan Keuangan
-![Ringkasan Keuangan](screenshot/ringkasan-keuangan.jpeg)
+![Ringkasan Keuangan](screenshoot/ringkasan-keuangan.jpeg)
 
 ### 4. Riwayat Transaksi
-![Riwayat Transaksi](screenshot/riwayat-transaksi.jpeg)
+![Riwayat Transaksi](screenshoot/riwayat-transaksi.jpeg)
 
 ### 5. Target Tabungan
-![Target Tabungan](screenshot/target-tabungan.jpeg)
+![Target Tabungan](screenshoot/target-tabungan.jpeg)
 
 ## 📦 Download Aplikasi
 
