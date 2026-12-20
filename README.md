@@ -1,17 +1,55 @@
-# nabungku
+# NabungKu 💰
 
-A new Flutter project.
+**NabungKu** adalah aplikasi mobile berbasis Flutter yang dibuat untuk membantu pengguna mencatat dan memantau kegiatan menabung.
 
-## Getting Started
+## 📱 Informasi Aplikasi
 
-This project is a starting point for a Flutter application.
+- **Nama Aplikasi:** NabungKu
+- **Platform:** Android
+- **Framework:** Flutter
+- **Bahasa Pemrograman:** Dart
+- **Versi:** 1.0.0
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Fitur Aplikasi
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Aplikasi NabungKu dikembangkan sebagai aplikasi pencatatan tabungan. Fitur yang tersedia dapat dilihat langsung melalui aplikasi.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Teknologi yang Digunakan
+
+- Flutter
+- Dart
+- Android Studio
+- Visual Studio Code
+- Git dan GitHub
+
+## 📸 Screenshot Aplikasi
+
+### 1. Halaman Utama
+![Halaman Utama](screenshot/halaman-utama.jpeg)
+
+### 2. Edit Tabungan
+![Edit Tabungan](screenshot/edit-tabungan.jpeg)
+
+### 3. Ringkasan Keuangan
+![Ringkasan Keuangan](screenshot/ringkasan-keuangan.jpeg)
+
+### 4. Riwayat Transaksi
+![Riwayat Transaksi](screenshot/riwayat-transaksi.jpeg)
+
+### 5. Target Tabungan
+![Target Tabungan](screenshot/target-tabungan.jpeg)
+
+## 📦 Download Aplikasi
+
+Versi terbaru: **v1.0.0**
+
+[Download NabungKu APK](https://github.com/ulil899/uas-pemoragraman-mobile-701240003-nabungku/releases/tag/v1.0.0)
+
+## 👨‍💻 Pengembang
+
+- **Nama:** Ulil Fadhli
+- **NIM:** 701240003
+
+## 📄 Lisensi
+
+Project ini dibuat untuk memenuhi tugas Ujian Akhir Semester Pemrograman Mobile.
